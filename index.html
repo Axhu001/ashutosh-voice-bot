@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashutosh's Voice Bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">▥</div>
+        <h1>Ashutosh's Voice Bot</h1>
+      </div>
+      <button id="stopBtn" class="stop-btn" title="Stop voice">⏹ Stop</button>
+    </header>
+
+    <section class="hero">
+      <h2>Hi! I'm <span>Ashutosh Vishwakarma</span></h2>
+    </section>
+
+    <section class="conversation-grid">
+      <article class="panel user-panel">
+        <div class="panel-title"><span class="circle-icon">👤</span> Your Question</div>
+        <p id="userQuestionText" class="panel-text muted">Your spoken or typed question will appear here.</p>
+      </article>
+
+      <section class="mic-zone">
+        <button id="speakBtn" class="mic-button" title="Tap to speak">🎙️</button>
+        <p id="micLabel">Tap to Speak</p>
+        <p id="status">Click the microphone and allow permission.</p>
+      </section>
+
+      <article class="panel bot-panel">
+        <div class="panel-title"><span class="circle-icon bot">🤖</span> Bot Answer</div>
+        <p id="answer" class="panel-text muted">Bot answer will appear here.</p>
+      </article>
+    </section>
+
+    <section class="input-row">
+      <div class="keyboard-icon">⌨️</div>
+      <textarea id="question" rows="1" placeholder="Type your question here..."></textarea>
+      <button id="askBtn" class="ask-btn">Ask <span>➤</span></button>
+    </section>
+
+    <section class="samples">
+      <h3>💡 Try These Questions</h3>
+      <div id="sampleQuestions" class="chips"></div>
+    </section>
+
+    <footer>
+      <span>🛡️ Built with ❤️ by Ashutosh Vishwakarma</span>
+      <span>✨ Stay Curious. Keep Building.</span>
+      <span>🔒 No data is stored.</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
